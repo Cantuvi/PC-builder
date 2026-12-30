@@ -1,0 +1,14 @@
+name: Check which stores can be read
+on:
+  push:
+    branches: [claude/project-thread-shmvi7]
+    paths: [tools/probe.py, .github/workflows/probe.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/probe.py
