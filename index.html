@@ -42,6 +42,7 @@ h3{font-size:20px;font-weight:700}
 :focus-visible{outline:3px solid var(--act);outline-offset:3px}
 .soft{color:var(--soft)}
 .small{font-size:16px}
+.counted{margin-top:36px}
 .asof{margin-top:16px;max-width:60ch;color:var(--soft)}
 .asof b{color:inherit}
 .num{font-variant-numeric:tabular-nums}
@@ -428,7 +429,15 @@ dialog .row{margin-top:20px}
         <ul class="srclist" id="srclist" style="margin-top:16px"></ul>
         <p class="small soft">Frame rates marked "about" are estimates worked out from percentage gaps in reviews. The rest are measured averages from Tom's Hardware. Results for single games come from TechPowerUp, and the ones it didn't test are our own judgement. The guide covers AMD processors only for now.</p>
       </section>
+      <section class="lower" id="privacy" data-counted hidden>
+        <h2 tabindex="-1">Privacy: how visits are counted</h2>
+        <p>The person who runs this guide wants to know roughly how many people use it. Cloudflare, an outside company, does the counting with its free Web Analytics tool.</p>
+        <p style="margin-top:12px"><b>What gets counted:</b> that the page was opened and when, the site that sent you here, your country, your type of device and browser, and how fast the page loaded.</p>
+        <p style="margin-top:12px"><b>What doesn't:</b> your name, your answers or your budget. The counter sets no cookies and saves nothing on your device. Your internet address (IP) has to reach Cloudflare for the page to connect, and <a href="https://developers.cloudflare.com/web-analytics/faq/" target="_blank" rel="noopener">Cloudflare says</a> it throws it away and doesn't store it.</p>
+        <p style="margin-top:12px"><b>Who sees it:</b> apart from Cloudflare itself, only the person who runs this guide, through their own Cloudflare login. Cloudflare may handle the data outside Australia. To opt out, turn on "Do Not Track" or "Global Privacy Control" in your browser and the counter won't load.</p>
+      </section>
     </section>
+    <p class="small soft counted" data-counted hidden>Visits to this guide are counted, without cookies. <button class="link" id="privlink">What is counted</button></p>
   </main>
 
   <aside class="bench" id="bench" aria-label="Drawing of the PC">
@@ -1396,6 +1405,16 @@ try{const a=JSON.parse(sessionStorage.getItem('pcguide-answers')||'null');if(a&&
 /* the newest daily prices, from the project's own files. Without a connection the built-in prices stay. */
 (async()=>{for(const u of ['https://raw.githubusercontent.com/Cantuvi/PC-builder/HEAD/prices.json','https://cantuvi.github.io/PC-builder/prices.json'])
   try{const r=await fetch(u,{signal:AbortSignal.timeout(8000)});if(r.ok&&applyFeed(await r.json())){was=null;render();return}}catch(e){}})();
+/* visitor counter: Cloudflare Web Analytics. The token only says which site a visit belongs to. It is public by design and gives no access to the numbers.
+   It runs on the public site only, never in downloaded copies, and never for visitors who ask not to be tracked. */
+const COUNTER='',SITE='cantuvi.github.io';
+if(COUNTER&&location.hostname==SITE){
+  document.querySelectorAll('[data-counted]').forEach(e=>e.hidden=false);
+  $('#privlink').onclick=()=>{go('more');const h=$('#privacy h2');h.scrollIntoView();h.focus({preventScroll:true})};
+  if(!navigator.globalPrivacyControl&&navigator.doNotTrack!='1'){
+    const s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';
+    s.dataset.cfBeacon=JSON.stringify({token:COUNTER,spa:false});document.body.append(s)}
+}
 preset(2,'v');go.first=true;
 if(readHash()){hasPc=true;if(finished()&&A.use!='everyday')solved=ask4(A.bud?A.bud-needCost(needs()):Infinity);go('pc',true)}else{preset(2,'v');S.win=S.mon=S.kb='none';go('ask',true)}
 </script>
