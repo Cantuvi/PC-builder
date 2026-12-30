@@ -42,6 +42,8 @@ h3{font-size:20px;font-weight:700}
 :focus-visible{outline:3px solid var(--act);outline-offset:3px}
 .soft{color:var(--soft)}
 .small{font-size:16px}
+.asof{margin-top:16px;max-width:60ch;color:var(--soft)}
+.asof b{color:inherit}
 .num{font-variant-numeric:tabular-nums}
 
 /* top bar */
@@ -799,7 +801,7 @@ function budgetLine(){
 function askView(){
   const ids=qIds();Q=Math.min(Q,ids.length-1);const id=ids[Q],q=QS[id](),n=Math.max(ids.length,A.use?0:6);
   $('#v-ask').innerHTML=`<div class="prog"><i style="--w:${Math.round(Q/n*100)}%"></i><span>Question ${Q+1}${A.use&&A.use!='everyday'?' of '+n:''}</span></div>
-   <h1 tabindex="-1">${q.h}</h1><p class="help">${q.p}</p>${q.b}
+   <h1 tabindex="-1">${q.h}</h1><p class="help">${q.p}</p>${Q?'':`<p class="asof small">Prices are as of <b>${new Date(CHECKED+'T00:00').toLocaleDateString('en-AU',{month:'long',year:'numeric'})}</b>. We update them once a month, and check two stores (PLE and Mwave) every day.</p>`}${q.b}
    ${q.next!=null?`<p class="row">${q.next?`<button class="btn main" data-next>${q.next}</button>`:`<span class="soft">${q.hint}</span>`}</p>`:''}
    <div class="foot">${Q?'<button class="link" data-back>Back</button>':'<span></span>'}${q.one&&answered(id)?'<button class="link" data-next>Keep this answer and go on</button>':''}${Q?'':'<button class="link" data-nav="parts">I know PCs, show me everything</button>'}</div>`;
   $('#caption').textContent=q.c;
