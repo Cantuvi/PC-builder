@@ -1407,7 +1407,7 @@ try{const a=JSON.parse(sessionStorage.getItem('pcguide-answers')||'null');if(a&&
   try{const r=await fetch(u,{signal:AbortSignal.timeout(8000)});if(r.ok&&applyFeed(await r.json())){was=null;render();return}}catch(e){}})();
 /* visitor counter: Cloudflare Web Analytics. The token only says which site a visit belongs to. It is public by design and gives no access to the numbers.
    It runs on the public site only, never in downloaded copies, and never for visitors who ask not to be tracked. */
-const COUNTER='',SITE='cantuvi.github.io';
+const COUNTER='13d13f4601ae433aadffde6cce70d2bd',SITE='cantuvi.github.io';
 if(COUNTER&&location.hostname==SITE){
   document.querySelectorAll('[data-counted]').forEach(e=>e.hidden=false);
   $('#privlink').onclick=()=>{go('more');const h=$('#privacy h2');h.scrollIntoView();h.focus({preventScroll:true})};
