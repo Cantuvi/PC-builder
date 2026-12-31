@@ -1,41 +1,41 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "parts": {
   "5500f": {
    "p": 149.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/687958/amd-ryzen-5-5500f-6-core-12-thread-up-to-44ghz-am4-with-wraith-stealth-cooler",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "5600": {
    "p": 189.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/651834/amd-ryzen-5-5600-6-core-12-thread-up-to-44ghz-am4-with-wraith-stealth-cooler",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "5700x": {
    "p": 309.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/651833/amd-ryzen-7-5700x-8-core-16-thread-up-to-46ghz-am4-no-hsf-retail-box",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "5800x3d": {
    "p": 549.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/685083/amd-ryzen-7-5800x3d-8-core-16-thread-up-to-45ghz-am4-no-hsf-retail-box-10th-anniversary-edition",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "7500x3d": {
    "p": 409.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/680371/amd-ryzen-5-7500x3d-6-core-12-thread-up-to-45ghz-am5-no-hsf-retail-box",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "7600": {
    "p": 499.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/660329/xfx-speedster-swft-210-radeon-rx-7600-core-edition-8gb-gddr6-",
-   "d": "2026-12-30",
+   "d": "2026-12-31",
    "alt": {
     "p": 499.0,
     "st": "Mwave",
@@ -46,13 +46,13 @@
    "p": 489.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/685008/amd-ryzen-7-7700x3d-8-core-16-thread-up-to-45ghz-am5-no-hsf-retail-box",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "7800x3d": {
    "p": 547.0,
    "st": "Mwave",
    "u": "https://www.mwave.com.au/products/amd-ryzen-7-7800x3d-8-core-16-thread-up-to-50ghz-am5-unlocked-cpu-processor-ac61927",
-   "d": "2026-12-30",
+   "d": "2026-12-31",
    "alt": {
     "p": 599.0,
     "st": "PLE",
@@ -60,10 +60,10 @@
    }
   },
   "9060xt16": {
-   "p": 999.0,
+   "p": 949.0,
    "st": "Mwave",
    "u": "https://www.mwave.com.au/products/asus-dual-radeon-rx-9060-xt-16gb-gddr6-video-card-ac92575",
-   "d": "2026-12-30",
+   "d": "2026-12-31",
    "alt": {
     "p": 1069.0,
     "st": "PLE",
@@ -73,18 +73,18 @@
    }
   },
   "9070xt": {
-   "p": 1649.0,
+   "p": 1879.0,
    "st": "PLE",
-   "u": "https://www.ple.com.au/products/673937/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6",
-   "n": "Sapphire Pulse Radeon RX 9070 XT 16GB",
-   "len": 320,
-   "d": "2026-12-30"
+   "u": "https://www.ple.com.au/products/672551/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6",
+   "n": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB",
+   "len": 288,
+   "d": "2026-12-31"
   },
   "9800x3d": {
    "p": 648.0,
    "st": "Mwave",
    "u": "https://www.mwave.com.au/products/amd-ryzen-7-9800x3d-8-core-16-thread-am5-up-to-52ghz-am5-unlocked-cpu-processor-ac79140",
-   "d": "2026-12-30",
+   "d": "2026-12-31",
    "alt": {
     "p": 699.0,
     "st": "PLE",
@@ -95,55 +95,55 @@
    "p": 169.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/687768/msi-pro-b550m-p-wifi6e-am4-matx-desktop-motherboard",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "b550w": {
    "p": 129.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/674322/gigabyte-b550m-ds3h-ac-r2-am4-matx-desktop-motherboard",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "b850": {
    "p": 209.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/687707/asus-tuf-gaming-b850m-e-wifi-am5-matx-desktop-motherboard",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "b850p": {
    "p": 279.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/676570/msi-pro-b850m-p-wifi-am5-matx-desktop-motherboard",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "d4-16": {
    "p": 229.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/652475/gskill-ripjaws-v-16gb-kit-2x8gb-ddr4-3200-c16",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "d4-32": {
    "p": 439.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/679947/gskill-aegis-32gb-kit-2x16gb-ddr4-3200-c16",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "d5-16": {
    "p": 359.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/686941/lexar-thor-g2-16gb-kit-2x8gb-ddr5-6000-c38",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "d5-32": {
    "p": 799.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/685922/lexar-thor-g2-32gb-kit-2x16gb-ddr5-6000-c38",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "fhd": {
    "p": 119.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/683418/gigabyte-gs24f14a-24-1080p-144hz-ips-gaming-monitor",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "gre": {
    "p": 1139.0,
@@ -151,49 +151,55 @@
    "u": "https://www.ple.com.au/products/684913/xfx-swift-radeon-rx-9070-gre-12gb-gddr6",
    "n": "XFX Swift Radeon RX 9070 GRE 12GB",
    "len": 301,
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "kb": {
    "p": 32.0,
    "st": "Mwave",
    "u": "https://www.mwave.com.au/products/logitech-mk120-desktop-keyboard-and-mouse-combo-aa26207",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
+  },
+  "nq1": {
+   "p": 219.0,
+   "st": "PLE",
+   "u": "https://www.ple.com.au/products/680021/lexar-nq780-pcie-gen4-nvme-m2-ssd-1tb",
+   "d": "2026-12-31"
   },
   "nv1": {
    "p": 299.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/668616/kingston-nv3-pcie-gen4-nvme-m2-ssd-1tb",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "nv2": {
    "p": 529.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/668617/kingston-nv3-pcie-gen4-nvme-m2-ssd-2tb",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "qhd": {
    "p": 179.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/682428/aoc-gaming-q27g40e-27-1440p-180hz-fast-ips-monitor",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "rm750": {
    "p": 125.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/672028/corsair-rm750e-750w-gold-atx-31-modular-psu",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "rm850": {
    "p": 199.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/672029/corsair-rm850e-850w-gold-atx-31-modular-psu",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   "win": {
    "p": 219.0,
    "st": "PLE",
    "u": "https://www.ple.com.au/products/652038/microsoft-windows-11-home-retail-64-bit-eng-intl-usb",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   }
  }
 }
